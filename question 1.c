@@ -1,0 +1,10 @@
+#include<stdio.h>
+int main()
+{
+float daily_usage;
+printf("Enter your daily water usage(liters): ");
+scanf("%f",&daily_usage);
+if(daily_usage<=100)
+{ printf("Efficient Usage"); }
+else { printf("High Usage Detected");
+return 0; }
